@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payment — LA IMPERIAL</title>
+<link rel="icon" type="image/png" sizes="32x32" href="la.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<!-- Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+/* ---------- NAVBAR ---------- */
+.navbar {
+  background: rgba(15, 20, 35, 0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(150, 160, 180, 0.2);
+  height: 70px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.navbar-brand img {
+  height: 100px;
+  width: 150px;
+  transition: all 0.3s ease;
+}
+
+/* Desktop nav links */
+#navbarNav {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.nav-link {
+  color: #bfc3ca !important;
+  margin: 0 12px;
+  font-weight: 500;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #8cbaff !important;
+  text-shadow: 0 0 8px #8cbaff;
+}
+
+.navbar-toggler {
+  border: none;
+  outline: none;
+  z-index: 1002;
+  padding: 4px 8px;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.navbar-toggler-icon {
+  width: 1.5em;
+  height: 1.5em;
+}
+
+/* Navbar collapse bg */
+.navbar-collapse {
+  background: rgba(15,20,35,0.97);
+}
+
+/* Desktop: navbar always visible */
+@media (min-width: 992px) {
+  .navbar-collapse {
+    display: flex !important;
+  }
+}
+
+/* Ensure collapse is hidden by default on mobile/tablet */
+@media (max-width: 991px) {
+  .navbar-collapse:not(.show) {
+    display: none !important;
+  }
+  
+  .navbar-collapse.show {
+    display: block !important;
+  }
+}
+
+/* ===== TABLET ≤ 991px ===== */
+@media (max-width: 991px) {
+  .navbar-brand img {
+    height: 100px;
+  }
+
+  #navbarNav {
+    justify-content: center !important;
+    text-align: center;
+  }
+
+  .nav-item {
+    margin: 10px 0;
+  }
+  
+  .navbar-collapse:not(.show) {
+    display: none !important;
+  }
+  
+  .navbar-collapse.show {
+    display: block !important;
+  }
+}
+
+/* ===== MOBILE ≤ 767px ===== */
+@media (max-width: 767px) {
+  .navbar {
+    height: 65px;
+    padding: 0 15px;
+  }
+
+  /* LOGO CENTER */
+  .navbar-brand {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1001;
+  }
+
+  .navbar-brand img {
+    height: 100px;
+  }
+
+  #navbarNav {
+    justify-content: center !important;
+    text-align: center;
+  }
+
+  .nav-item {
+    margin: 10px 0;
+  }
+
+  .navbar-collapse {
+    position: absolute !important;
+    top: 65px;
+    left: 0;
+    width: 100%;
+    padding: 15px 0;
+    display: none !important;
+  }
+  
+  .navbar-collapse.show {
+    display: block !important;
+  }
+
+  .navbar-toggler {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+  }
+}
+
+/* ===== EXTRA SMALL ≤ 575px ===== */
+@media (max-width: 575px) {
+  .navbar-brand img {
+    height: 100px;
+  }
+  
+  .nav-link {
+    font-size: 0.9rem;
+    margin: 0 8px;
+  }
+}
+.navbar.navbar-expand-lg .navbar-toggler .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='%23ffffff' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: 100% 100% !important;
+}
+
+/* ---------- BACKGROUND ---------- */
+body{
+    min-height:100vh;
+    background: url("bluee.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding-top: 70px;
+    padding-bottom: 40px;
+}
+body::before{
+    content:"";
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:linear-gradient(135deg, rgba(92, 89, 89, 0.82), rgba(0,0,0,0.61));
+    backdrop-filter: blur(5px);
+    z-index:-1;
+}
+
+/* ---------- WRAPPER ---------- */
+.wrapper{
+    max-width:1350px;
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+    z-index:1;
+    padding: 20px;
+}
+
+@keyframes waveGlow{
+    0%{ background-position:0% 50%; }
+    50%{ background-position:100% 50%; }
+    100%{ background-position:0% 50%; }
+}
+@keyframes logoFloat{
+    0%{ transform:translateY(0px); }
+    50%{ transform:translateY(-4px); }
+    100%{ transform:translateY(0px); }
+}
+
+/* ---------- ATM CARD ---------- */
+.card-box{ 
+    width:480px; 
+    max-width:100%;
+    height:290px; 
+    perspective:1200px; 
+}
+.card{
+    width:100%; height:100%; border-radius:20px;
+    background: linear-gradient(135deg,#b89623,#a6841d,#8a6f14);
+    background-size:220% 220%;
+    animation: shineMove 6s ease infinite;
+    color:rgb(0,0,0); padding:30px; position:relative;
+    box-shadow:0 0 6px rgb(206,187,84),0 0 6px rgb(206,187,84),0 0 6px rgb(206,187,84) inset;
+    transform-style:preserve-3d;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover{
+    box-shadow:0 0 10px rgb(255,238,0),0 0 10px rgb(251,255,0),0 0 10px rgb(255,251,0) inset;
+}
+@keyframes shineMove{0%{background-position:0% 50%;}50%{background-position:100% 50%;}100%{background-position:0% 50%;}}
+
+.card::after{
+    content:"";
+    position:absolute; top:0; left:0; width:100%; height:100%;
+    border-radius:20px;
+    background:linear-gradient(120deg,rgba(255,255,255,0.22),rgba(255,255,255,0) 65%);
+    mix-blend-mode:screen; pointer-events:none; z-index:1;
+}
+
+.card-chip{
+    width:60px; height:45px; background: linear-gradient(145deg,#d4d4d4,#a0a0a0);
+    border-radius:6px; border:2px solid #fff; box-shadow:0 4px 8px rgba(0,0,0,0.5);
+    position:relative; z-index:3; animation: chipGlow 2s infinite alternate;
+    display:flex; flex-direction:column; justify-content:space-around; padding:4px;
+}
+.card-chip::before,.card-chip::after{
+    content:""; display:block; height:2px; background: rgba(255,253,253,0.6); border-radius:1px;
+}
+.card-chip::after{ width:80%; margin:0 auto; }
+@keyframes chipGlow{0%{box-shadow:0 4px 8px rgba(0,0,0,0.3);}100%{box-shadow:0 4px 12px rgba(255,255,255,0.7);}}
+
+
+.card-number{ font-size:1.6rem; letter-spacing:3px; margin-top:40px; position:relative; z-index:5; }
+.card-footer{ position:absolute; bottom:25px; left:30px; right:30px; display:flex; justify-content:space-between; z-index:5; }
+.label{ font-size:0.7rem; opacity:0.85; }
+
+/* ---------- PAYMENT FORM ---------- */
+.payment-box{ 
+    width: 700px;
+    max-width:100%;
+    background: rgba(0,0,30,0.85); 
+    padding:30px; 
+    border-radius:15px; 
+    box-shadow:0 15px 40px rgba(0,0,0,0.5); 
+    color:white; 
+}
+.payment-box h2{ margin-bottom:10px; font-weight:600; }
+
+.cart-list{
+    max-height:150px; overflow-y:auto; margin-bottom:15px;
+    padding:10px; background: rgba(255,255,255,0.05); border-radius:8px; font-size:0.95rem; color:#fff;
+}
+.cart-list p{ margin-bottom:5px; display:flex; justify-content:space-between; }
+
+.input-group{ margin-bottom:18px; }
+.input-group label{ font-weight:500;color:#ccc; }
+.input-group input{
+    width:100%; padding:10px; border:none; border-bottom:2px solid #1a73e8; outline:none; font-size:1rem;
+    background: rgba(255,255,255,0.05); color:white;
+}
+.row-flex{ display:flex; gap:15px; flex-wrap: wrap; }
+.btn-pay{ width:100%; padding:13px; background:#1a73e8; color:white; border:none; border-radius:8px; margin-top:18px; font-size:1.1rem; cursor:pointer; transition:0.3s; }
+.btn-pay:hover{ background:#0d58bf; }
+
+/* ===== RESPONSIVE MEDIA QUERIES ===== */
+
+/* Tablet ≤ 991px */
+@media (max-width: 991px) {
+    
+    
+    .wrapper {
+        gap: 30px;
+        padding: 15px;
+    }
+    
+    .card-box {
+        width: 100%;
+        max-width: 450px;
+    }
+    
+    .payment-box {
+        width: 100%;
+        max-width: 450px;
+    }
+}
+
+/* Mobile ≤ 767px */
+@media (max-width: 767px) {
+ 
+    body {
+        padding-top: 65px;
+        padding-bottom: 30px;
+    }
+    
+    .wrapper {
+        gap: 25px;
+        padding: 10px;
+    }
+    
+    .card-box {
+        height: 260px;
+    }
+    
+    .card {
+        padding: 25px;
+    }
+    
+    .card-number {
+        font-size: 1.4rem;
+        margin-top: 30px;
+    }
+    
+    .payment-box {
+        padding: 25px 20px;
+    }
+    
+    .payment-box h2 {
+        font-size: 1.5rem;
+    }
+    
+    .row-flex {
+        gap: 10px;
+    }
+    
+    .row-flex .input-group {
+        flex: 1;
+        min-width: calc(33.333% - 7px);
+    }
+}
+
+/* Extra Small ≤ 575px */
+@media (max-width: 575px) {
+    
+    
+    body {
+        padding-top: 65px;
+        padding-bottom: 20px;
+    }
+    
+    .wrapper {
+        gap: 20px;
+        padding: 10px 5px;
+    }
+    
+    .card-box {
+        height: 240px;
+    }
+    
+    .card {
+        padding: 20px;
+    }
+    
+    .card-chip {
+        width: 50px;
+        height: 38px;
+    }
+    
+    .card-number {
+        font-size: 1.2rem;
+        letter-spacing: 2px;
+        margin-top: 25px;
+    }
+    
+    .card-footer {
+        bottom: 20px;
+        left: 20px;
+        right: 20px;
+        font-size: 0.9rem;
+    }
+    
+    .payment-box {
+        padding: 20px 15px;
+    }
+    
+    .payment-box h2 {
+        font-size: 1.3rem;
+    }
+    
+    .cart-list {
+        max-height: 120px;
+        font-size: 0.85rem;
+    }
+    
+    .input-group label {
+        font-size: 0.9rem;
+    }
+    
+    .input-group input {
+        padding: 8px;
+        font-size: 0.95rem;
+    }
+    
+    .row-flex .input-group {
+        min-width: calc(50% - 5px);
+    }
+    
+    .row-flex .input-group:last-child {
+        min-width: 100%;
+    }
+    
+    .btn-pay {
+        padding: 12px;
+        font-size: 1rem;
+    }
+}
+
+/* ========== 2-COLUMN FORM LAYOUT ADDED ========== */
+.two-columns {
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+}
+
+.left-section,
+.right-section {
+    width: 300px;
+}
+
+.row-flex {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .two-columns {
+        flex-direction: column;
+    }
+    .left-section,
+    .right-section {
+        width: 100%;
+    }
+}
+.custom-select-wrapper {
+  position: relative;
+  width: 100%;
+  cursor: pointer;
+}
+
+/* Trigger */
+.custom-select-trigger {
+  padding: 10px;
+  background: rgba(255,255,255,0.05);
+  color: white;
+  border-radius: 5px;
+  border-bottom: 2px solid #1a73e8;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+/* Hover / Focus */
+.custom-select-trigger:hover,
+.custom-select-trigger.active {
+  background: rgba(255,255,255,0.1);
+  border-bottom: 2px solid #8cbaff;
+}
+
+/* Options Container */
+.custom-options {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background: rgba(0,0,30,0.9);
+  border-radius: 5px;
+  margin-top: 5px;
+  display: none;
+  flex-direction: column;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+  z-index: 100;
+}
+
+/* Individual Option */
+.custom-option {
+  padding: 10px;
+  color: white;
+  transition: 0.3s;
+}
+.custom-option:hover {
+  background: rgba(30, 115, 232, 0.3); /* neon hover glow */
+  color: #8cbaff;
+}
+
+/* Show Options */
+.custom-select-wrapper.active .custom-options {
+  display: flex;
+}
+</style>
+</head>
+<body>
+
+<!-- ====== NAVBAR ====== -->
+<nav class="navbar navbar-expand-lg fixed-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="mainlogo.png" alt="Logo" class="nav-logo">
+    </a>
+    <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div id="navbarNav" class="collapse navbar-collapse justify-content-end">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="brands.html">Brands</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="compare.html">Compare</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+    </div>
+  </div>
+</nav>
+
+<div class="wrapper">
+    <div class="card-box">
+        <div class="card" id="atmCard">
+            <div class="card-chip"></div>
+            <div class="card-number">1234 5678 9012 3456</div>
+            <div class="card-footer">
+                <div><div class="label">CARDHOLDER NAME</div><div>Hassan Ahmed</div></div>
+                <div><div class="label">EXPIRY</div><div>12/28</div></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="payment-box">
+        <h2>Payment Details</h2>
+        <div class="cart-list" id="cartList"></div>
+        <form id="paymentForm">
+
+
+<div class="payment-container">
+
+  <!-- SUCCESS MESSAGE -->
+  <div id="paymentMessage" style="display:none; padding: 15px; background-color: #4CAF50; color: white; margin-bottom: 10px; border-radius: 5px;">
+      Payment Successful!
+  </div>
+
+  <form id="paymentForm">
+
+      <div class="two-columns">
+
+          <!-- =========== PERSONAL DETAILS =========== -->
+          <div class="left-section">
+              <h3>Personal Details</h3>
+
+              <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" name="fullname" id="fullname" autocomplete="off" required>
+              </div>
+
+              <div class="input-group">
+                  <label>Address</label>
+                  <input type="text" required>
+              </div>
+
+              <div class="input-group">
+                <label>Country</label>
+                <div class="custom-select-wrapper">
+                  <div class="custom-select-trigger">Select Country ▼</div>
+                  <div class="custom-options">
+                    <span class="custom-option" data-value="Pakistan">Pakistan</span>
+                    <span class="custom-option" data-value="UAE">UAE</span>
+                    <span class="custom-option" data-value="Saudi Arabia">Saudi Arabia</span>
+                    <span class="custom-option" data-value="India">India</span>
+                    <span class="custom-option" data-value="UK">UK</span>
+                  </div>
+                </div>
+                <input type="hidden" name="country" id="countryInput" required>
+              </div>
+
+              <div class="input-group">
+                  <label>Mobile Number</label>
+                  <input type="text" maxlength="15" oninput="this.value=this.value.replace(/[^0-9]/g,'')" required>
+              </div>
+
+              <div class="input-group">
+                <label>Post Code</label>
+                <input type="text" maxlength="15" oninput="this.value=this.value.replace(/[^0-9]/g,'')" required>
+            </div>
+
+          </div>
+
+          <!-- =========== CARD DETAILS =========== -->
+          <div class="right-section">
+              <h3>Card Details</h3>
+
+              <div class="input-group">
+                <label>Card Holder Name</label>
+                <input type="text" name="cardholder" id="cardholder" autocomplete="off" required>
+              </div>
+
+              <div class="input-group">
+                  <label>Card Number</label>
+                  <input type="text" maxlength="16" oninput="this.value=this.value.replace(/[^0-9]/g,'')" required>
+              </div>
+
+              <div class="row-flex">
+                  <div class="input-group">
+                      <label>MM</label>
+                      <input type="text" maxlength="2" oninput="this.value=this.value.replace(/[^0-9]/g,'')" required>
+                  </div>
+
+                  <div class="input-group">
+                      <label>YY</label>
+                      <input type="text" maxlength="2" oninput="this.value=this.value.replace(/[^0-9]/g,'')" required>
+                  </div>
+
+                  <div class="input-group">
+                      <label>CVV</label>
+                      <input type="text" maxlength="3" oninput="this.value=this.value.replace(/[^0-9]/g,'')" required>
+                  </div>
+              </div>
+
+              <div class="pay-amount" id="payAmount"></div>
+          </div>
+
+      </div>
+
+      <button type="submit" class="btn-pay">PAY</button>
+  </form>
+</div>
+
+
+
+
+<script>
+// ===== SESSION STORAGE CART =====
+let cart = JSON.parse(sessionStorage.getItem('cart')) || [];
+let total = 0;
+const cartList = document.getElementById('cartList');
+
+function renderCart(){
+    cartList.innerHTML = '';
+    total = 0;
+
+    if(cart.length>0){
+        cart.slice().reverse().forEach(item=>{
+            total += item.price * item.qty;
+            cartList.innerHTML += `<p><span>${item.name} x${item.qty}</span><span>$${(item.price*item.qty).toFixed(2)}</span></p>`;
+        });
+    } else {
+        cartList.innerHTML = `<p style="text-align:center;color:#ccc;">Your cart is empty</p>`;
+    }
+
+    document.getElementById('payAmount').innerHTML = `<p style='margin-top:10px;font-weight:600'>Total Amount: <b>$${total.toFixed(2)}</b></p>`;
+}
+
+// ===== CARD 3D ROTATION =====
+const card = document.getElementById('atmCard');
+card.addEventListener('mousemove', e=>{
+    const rect = card.getBoundingClientRect();
+    const x = e.clientX - rect.left - rect.width/2;
+    const y = e.clientY - rect.top - rect.height/2;
+    card.style.transform = `rotateY(${x/25}deg) rotateX(${-y/25}deg)`;
+});
+card.addEventListener('mouseleave', ()=>{ card.style.transform='rotateY(0deg) rotateX(0deg)'; });
+
+// ===== PAYMENT SUBMIT =====
+document.getElementById('paymentForm').addEventListener('submit', e => {
+    e.preventDefault();
+
+    // Show the message div
+    const messageDiv = document.getElementById('paymentMessage');
+    messageDiv.style.display = 'block';
+
+    // Optional: hide it after 3 seconds and redirect
+    setTimeout(() => {
+        messageDiv.style.display = 'none';
+        sessionStorage.removeItem('cart');
+        window.location.href = 'index.html';
+    }, 3000);
+});
+
+// ===== INITIAL RENDER =====
+renderCart();
+
+const selectTrigger = document.querySelector('.custom-select-trigger');
+const selectWrapper = document.querySelector('.custom-select-wrapper');
+const options = document.querySelectorAll('.custom-option');
+const hiddenInput = document.getElementById('countryInput');
+
+selectTrigger.addEventListener('click', () => {
+  selectWrapper.classList.toggle('active');
+});
+
+options.forEach(option => {
+  option.addEventListener('click', () => {
+    selectTrigger.textContent = option.textContent + ' ▼';
+    hiddenInput.value = option.dataset.value;
+    selectWrapper.classList.remove('active');
+  });
+});
+
+// Close dropdown if clicked outside
+document.addEventListener('click', e => {
+  if (!selectWrapper.contains(e.target)) {
+    selectWrapper.classList.remove('active');
+  }
+});
+
+document.addEventListener('DOMContentLoaded', () => {
+    // Full Name
+    const fullNameInput = document.getElementById('fullname');
+    // Card Holder Name
+    const cardHolderInput = document.getElementById('cardholder');
+
+    function lettersOnly(e) {
+        const char = String.fromCharCode(e.which);
+        if (!/^[a-zA-Z ]$/.test(char)) {
+            e.preventDefault();
+        }
+    }
+
+    function pasteFilter(e) {
+        const paste = (e.clipboardData || window.clipboardData).getData('text');
+        if (/[^a-zA-Z ]/.test(paste)) {
+            e.preventDefault();
+        }
+    }
+
+    // Attach listeners
+    [fullNameInput, cardHolderInput].forEach(input => {
+        input.addEventListener('keypress', lettersOnly);
+        input.addEventListener('paste', pasteFilter);
+    });
+});
+
+</script>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

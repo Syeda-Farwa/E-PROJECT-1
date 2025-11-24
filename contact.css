@@ -1,0 +1,431 @@
+/* =========================================
+   CONTACT PAGE - DARK FUTURISTIC
+========================================= */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700&family=Poppins:wght@400;500;600&display=swap');
+
+/* GLOBAL */
+body {
+  background-color: #0d1117;
+  color: #d3d6db;
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+
+  /* =====================
+     BACKGROUND IMAGE
+  ===================== */
+  background-image: url('Untitled\ design.png'); /* yahan apni image ka path do */
+  background-repeat: no-repeat;           /* image repeat nahi hogi */
+  background-size: cover;                 /* screen cover karega, stretch nahi */
+  background-position: center center;     /* center align */
+  background-attachment: fixed;           /* optional: scroll ke sath move nahi karega */
+}
+
+/* =========================================
+   NAVBAR - MATCHING MAIN THEME
+========================================= */
+.navbar {
+  background: rgba(15, 20, 35, 0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(150, 160, 180, 0.2);
+  height: 70px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.navbar-brand img {
+  height: 100px;
+  width: 150px;
+  transition: all 0.3s ease;
+}
+
+/* Desktop nav links */
+#navbarNav {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.nav-link {
+  color: #bfc3ca !important;
+  margin: 0 12px;
+  font-weight: 500;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #8cbaff !important;
+  text-shadow: 0 0 8px #8cbaff;
+}
+
+.navbar-toggler {
+  border: none;
+  outline: none;
+  z-index: 1002;
+  padding: 4px 8px;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.navbar-toggler-icon {
+  /* filter: invert(100%); */
+  width: 1.5em;
+  height: 1.5em;
+}
+
+/* Navbar collapse bg */
+.navbar-collapse {
+  background: rgba(15,20,35,0.97);
+}
+
+/* Desktop: navbar always visible */
+@media (min-width: 992px) {
+  .navbar-collapse {
+    display: flex !important;
+  }
+}
+
+/* Ensure collapse is hidden by default on mobile/tablet */
+@media (max-width: 991px) {
+  .navbar-collapse:not(.show) {
+    display: none !important;
+  }
+  
+  .navbar-collapse.show {
+    display: block !important;
+  }
+}
+
+/* ===== TABLET ≤ 991px ===== */
+@media (max-width: 991px) {
+  .navbar-brand img {
+    height: 100px;
+  }
+
+  #navbarNav {
+    justify-content: center !important;
+    text-align: center;
+  }
+
+  .nav-item {
+    margin: 10px 0;
+  }
+  
+  .navbar-collapse:not(.show) {
+    display: none !important;
+  }
+  
+  .navbar-collapse.show {
+    display: block !important;
+  }
+}
+
+/* ===== MOBILE ≤ 767px ===== */
+@media (max-width: 767px) {
+  .navbar {
+    height: 65px;
+    padding: 0 15px;
+  }
+
+  /* LOGO CENTER */
+  .navbar-brand {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1001;
+  }
+
+  .navbar-brand img {
+    height: 100px;
+  }
+
+  #navbarNav {
+    justify-content: center !important;
+    text-align: center;
+  }
+
+  .nav-item {
+    margin: 10px 0;
+  }
+
+  .navbar-collapse {
+    position: absolute !important;
+    top: 65px;
+    left: 0;
+    width: 100%;
+    padding: 15px 0;
+    display: none !important;
+  }
+  
+  .navbar-collapse.show {
+    display: block !important;
+  }
+
+  .navbar-toggler {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+  }
+}
+
+/* ===== EXTRA SMALL ≤ 575px ===== */
+@media (max-width: 575px) {
+  .navbar-brand img {
+    height: 100px;
+  }
+  
+  .nav-link {
+    font-size: 0.9rem;
+    margin: 0 8px;
+  }
+}
+.navbar.navbar-expand-lg .navbar-toggler .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='%23ffffff' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: 100% 100% !important;
+}
+/* ===================== CONTACT SECTION ===================== */
+.contact-section {
+  padding: 120px 0 80px;
+}
+
+.contact-card {
+  background: rgba(12, 16, 34, 0.85);
+  backdrop-filter: blur(12px);
+  border-radius: 18px;
+  padding: 40px;
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.15);
+  transition: all 0.3s ease;
+}
+.contact-card h2 {
+  font-weight: 700;
+  color: #8cbaff;
+  margin-bottom: 10px;
+}
+.contact-card p {
+  color: #d3d6db;
+  margin-bottom: 25px;
+}
+.contact-card input,
+.contact-card textarea {
+  background: rgba(230, 224, 224, 0.267);
+  border: 1px solid rgba(121, 130, 148, 0.15);
+  color: #e0e9ff;
+  border-radius: 10px;
+  padding: 10px 12px;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+.contact-card input:focus,
+.contact-card textarea:focus {
+  outline: none;
+  border-color: #00bfff;
+  box-shadow: 0 0 10px rgba(0,191,255,0.3);
+  background: rgba(70, 90, 140, 0.15);
+  color: #e0e9ff;
+}
+
+.contact-card .btn-primary {
+  background: linear-gradient(90deg, #4a6cff, #00bfff);
+  border: none;
+  border-radius: 50px;
+  font-weight: 500;
+  transition: all 0.4s ease;
+}
+.contact-card .btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.5);
+}
+
+/* MAP BOX */
+.map-box {
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.15);
+}
+
+/* FOOTER - inherited from main theme */
+footer {
+  background: rgba(12, 16, 34, 0.85);
+  backdrop-filter: blur(12px);
+  color: #bfc3ca;
+  text-align: center;
+  padding: 40px 0 25px;
+  border-top: none;
+}
+footer a { color: #8cbaff; transition: color 0.3s ease; }
+footer a:hover { color: #00bfff; }
+footer i { font-size: 1.2rem; transition: transform 0.3s ease, color 0.3s ease; }
+footer i:hover { transform: scale(1.2); color: #00bfff; }
+
+/* =========================================
+   CART SIDEBAR
+========================================= */
+.cart-sidebar {
+  width: 320px;
+  background: rgba(12, 16, 34, 0.85);
+  backdrop-filter: blur(12px);
+  border-left: 1px solid rgba(0, 191, 255, 0.3);
+  color: #d3d6db;
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100vh;
+  z-index: 3000;
+  transform: translateX(100%);
+  transition: transform 0.3s ease-in-out;
+  overflow-y: auto;
+  box-shadow: -4px 0 20px rgba(0, 191, 255, 0.15);
+}
+
+.cart-sidebar h4 {
+  font-weight: 700;
+  color: #8cbaff;
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: #bfc3ca;
+  margin-bottom: 10px;
+  background: rgba(255,255,255,0.03);
+  padding: 10px 12px;
+  border-radius: 8px;
+}
+
+.cart-item .item-name {
+  flex: 1;
+  min-width: 0;
+  font-weight: 500;
+  color: #7a7f91;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.cart-item button {
+  background: rgba(70, 90, 140, 0.4);
+  border: 1px solid rgba(140, 170, 255, 0.25);
+  color: #e0e9ff;
+  font-weight: 600;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.cart-item button:hover {
+  box-shadow: 0 0 12px rgba(0, 191, 255, 0.25);
+  background: rgba(70, 90, 140, 0.55);
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+@media (max-width: 991px) {
+  .contact-section { 
+    padding: 60px 2px 10px; 
+  }
+}
+
+@media (max-width: 767px) {
+  .contact-section { 
+    padding: 60px 2px 10px; 
+  }
+  
+  .cart-sidebar {
+    width: 100%;
+    max-width: 100%;
+  }
+  
+  .cart-item {
+    flex-wrap: wrap;
+    font-size: 0.85rem;
+  }
+  
+  .cart-item .item-name {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+}
+
+@media (max-width: 575px) {
+  .contact-section { 
+    padding: 60px 2px 10px; 
+  }
+  
+  .contact-card { 
+    padding: 10px; 
+  }
+  
+  .cart-sidebar {
+    padding: 15px;
+  }
+  
+  .cart-sidebar h4 {
+    font-size: 1.2rem;
+  }
+  
+  .cart-item {
+    font-size: 0.8rem;
+    padding: 8px 10px;
+  }
+}
+/* =========================================
+   SCROLLBAR
+========================================= */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0d1117; }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #00bfff, #4a6cff); border-radius: 4px; }
+
+/* ===== FOOTER RESPONSIVE ===== */
+@media (max-width: 767px) {
+  footer {
+    padding: 30px 0 20px;
+  }
+  
+  footer p {
+    font-size: 0.9rem;
+  }
+  
+  footer i {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 575px) {
+  footer {
+    padding: 25px 0 15px;
+  }
+  
+  footer p {
+    font-size: 0.85rem;
+    line-height: 1.6;
+  }
+  
+  footer a {
+    display: inline-block;
+    margin: 5px;
+  }
+}
+/* ===== SCROLL LINE RESPONSIVE ===== */
+@media (max-width: 767px) {
+  .scroll-line {
+    top: 65px;
+    height: 2px;
+  }
+}

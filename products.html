@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PRODUCTS | La Imperial Appliances</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- FontAwesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <!-- External CSS -->
+  <link rel="stylesheet" href="products.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="la.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body>
+
+
+<!-- ====== NAVBAR ====== -->
+  <nav class="navbar navbar-expand-lg fixed-top shadow-sm">
+    <div class="container">
+      
+      <!-- LOGO -->
+      <a class="navbar-brand" href="index.html">
+        <img src="mainlogo.png" alt="Logo" class="nav-logo">
+      </a>
+  
+      <!-- TOGGLER -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+  
+      <!-- NAV LINKS -->
+      <div id="navbarNav" class="collapse navbar-collapse justify-content-end">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="brands.html">Brands</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="compare.html">Compare</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" id="cartToggle">
+              <i class="bi bi-cart"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+<section class="categories-bar py-3 bg-light">
+    <div class="container">
+      <div class="d-flex flex-nowrap overflow-auto">
+        <button class="btn btn-outline-primary me-2 category-btn" data-category="all">All</button>
+        <button class="btn btn-outline-primary me-2 category-btn" data-category="washer">Washers</button>
+        <button class="btn btn-outline-primary me-2 category-btn" data-category="refrigerator">Refrigerators</button>
+        <button class="btn btn-outline-primary me-2 category-btn" data-category="microwave">Microwaves</button>
+        <button class="btn btn-outline-primary me-2 category-btn" data-category="ac">Air Conditioners</button>
+        <button class="btn btn-outline-primary me-2 category-btn" data-category="oven">Ovens</button>
+        <button class="btn btn-outline-primary me-2 category-btn" data-category="dryer">Dryers</button>
+        <button class="btn btn-outline-primary me-2 category-btn" data-category="blender">Blenders</button>
+        <button class="btn btn-outline-primary me-2 category-btn" data-category="airpurifier">Air Purifiers</button>
+      </div>
+    </div>
+  </section>
+
+<!-- ====== PAGE HEADING ====== -->
+<section class="py-5 mt-5">
+  <div class="container">
+    <h2 class="text-center"></h2>
+  </div>
+</section>
+
+<!-- ====== BRANDS & PRODUCTS ====== -->
+<div class="container py-4">
+
+  <!-- ===== BRAND: Samsung ===== -->
+  <div class="brand-section mb-5">
+    <h3 id="brand-samsung" class="mb-4 text-primary">Brand: Samsung</h3>
+    <div class="row g-4">
+      <!-- 8 Samsung Products -->
+      <div class="col-md-3"><div class="card product-card"><img src="washer1.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Samsung Smart Washer</h5><p class="card-text">EcoBubble™ technology.</p><span class="price">$599</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="refrigirator1.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Samsung Refrigerator</h5><p class="card-text">No-Frost & Inverter.</p><span class="price">$899</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="microwave1.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Samsung Microwave</h5><p class="card-text">Smart sensor heating.</p><span class="price">$249</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="ac1.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Samsung AC Split</h5><p class="card-text">Energy-efficient cooling.</p><span class="price">$699</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="oven1.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Samsung Oven</h5><p class="card-text">Smart baking & grilling.</p><span class="price">$349</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="dryer1.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Samsung Dryer</h5><p class="card-text">Gentle drying.</p><span class="price">$499</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="blender1.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Samsung Blender</h5><p class="card-text">Smooth blending.</p><span class="price">$129</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="purifier1.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Samsung Air Purifier</h5><p class="card-text">Fresh air purifier.</p><span class="price">$199</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+    </div>
+  </div>
+<div class="divider-3d"></div>
+  <!-- ===== BRAND: LG ===== -->
+  <div class="brand-section mb-5">
+    <h3 id="brand-lg" class="mb-4 text-primary">Brand: LG</h3>
+    <div class="row g-4">
+      <!-- 8 LG Products -->
+      <div class="col-md-3"><div class="card product-card"><img src="washer2.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">LG Washer</h5><p class="card-text">TurboWash technology.</p><span class="price">$579</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="refrigirator2.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">LG Refrigerator</h5><p class="card-text">Smart Inverter Compressor.</p><span class="price">$899</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="microwave2.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">LG Microwave</h5><p class="card-text">Smart heating.</p><span class="price">$239</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="ac2.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">LG AC Split</h5><p class="card-text">Dual inverter cooling.</p><span class="price">$699</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="oven2.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">LG Oven</h5><p class="card-text">Smart baking.</p><span class="price">$349</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="dryer2.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">LG Dryer</h5><p class="card-text">Gentle drying.</p><span class="price">$499</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="blender2.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">LG Blender</h5><p class="card-text">Smooth blending.</p><span class="price">$129</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="purifier2.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">LG Air Purifier</h5><p class="card-text">Clean air.</p><span class="price">$199</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+    </div>
+  </div>
+<div class="divider-3d"></div>
+  <!-- ===== BRAND: Haier ===== -->
+  <div class="brand-section mb-5">
+    <h3 id="brand-haier" class="mb-4 text-primary">Brand: Haier</h3>
+    <div class="row g-4">
+      <!-- 8 Haier Products -->
+      <div class="col-md-3"><div class="card product-card"><img src="washer3.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Haier Washer</h5><p class="card-text">Smart cleaning tech.</p><span class="price">$559</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="refrigirator3.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Haier Refrigerator</h5><p class="card-text">Inverter cooling.</p><span class="price">$879</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="microwave3.png" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Haier Microwave</h5><p class="card-text">Quick heating.</p><span class="price">$229</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="ac3.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Haier AC Split</h5><p class="card-text">Efficient cooling.</p><span class="price">$679</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="oven3.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Haier Oven</h5><p class="card-text">Smart oven.</p><span class="price">$339</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="dryer3.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Haier Dryer</h5><p class="card-text">Gentle drying.</p><span class="price">$489</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="blender3.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Haier Blender</h5><p class="card-text">Smooth blending.</p><span class="price">$119</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="purifier3.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Haier Air Purifier</h5><p class="card-text">Fresh air purifier.</p><span class="price">$189</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+    </div>
+  </div>
+<div class="divider-3d"></div>
+  <!-- ===== BRAND: Dawlance ===== -->
+  <div class="brand-section mb-5">
+    <h3 id="brand-dawlance" class="mb-4 text-primary">Brand: Dawlance</h3>
+    <div class="row g-4">
+      <!-- 8 Dawlance Products -->
+      <div class="col-md-3"><div class="card product-card"><img src="washer4.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Dawlance Washer</h5><p class="card-text">Smart washing.</p><span class="price">$569</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="refrigirator4.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Dawlance Refrigerator</h5><p class="card-text">Efficient cooling.</p><span class="price">$859</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="microwave4.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Dawlance Microwave</h5><p class="card-text">Quick heating.</p><span class="price">$219</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="ac4.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Dawlance AC Split</h5><p class="card-text">Cooling system.</p><span class="price">$669</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="oven4.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Dawlance Oven</h5><p class="card-text">Smart oven.</p><span class="price">$329</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="dryer4.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Dawlance Dryer</h5><p class="card-text">Gentle drying.</p><span class="price">$479</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="blender4.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Dawlance Blender</h5><p class="card-text">Smooth blending.</p><span class="price">$119</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="purifier4.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Dawlance Air Purifier</h5><p class="card-text">Fresh air purifier.</p><span class="price">$189</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+    </div>
+  </div>
+<div class="divider-3d"></div>
+  <!-- ===== BRAND: Kenwood ===== -->
+  <div class="brand-section mb-5">
+    <h3 id="brand-kenwood" class="mb-4 text-primary">Brand: Kenwood</h3>
+    <div class="row g-4">
+      <!-- 8 Kenwood Products -->
+      <div class="col-md-3"><div class="card product-card"><img src="washer5.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Kenwood Mixer</h5><p class="card-text">Professional mixing.</p><span class="price">$159</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="blender5.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Kenwood Blender</h5><p class="card-text">Smooth blending.</p><span class="price">$129</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="kenwoodtoaster.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Kenwood Toaster</h5><p class="card-text">Crispy toasts.</p><span class="price">$69</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="kenwoodcoffeemaker.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Kenwood Coffee Maker</h5><p class="card-text">Fresh coffee.</p><span class="price">$89</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="kenwoodfoodprocessor.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Kenwood Food Processor</h5><p class="card-text">Smart processing.</p><span class="price">$199</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="kenwoodjuicer.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Kenwood Juicer</h5><p class="card-text">Fresh juice.</p><span class="price">$149</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="oven5.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Kenwood Oven</h5><p class="card-text">Smart baking.</p><span class="price">$299</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="kenwoodairfryer.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Kenwood Air Fryer</h5><p class="card-text">Healthy frying.</p><span class="price">$179</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+    </div>
+  </div>
+<div class="divider-3d"></div>
+  <!-- ===== BRAND: TCL ===== -->
+  <div class="brand-section mb-5">
+    <h3 id="brand-tcl" class="mb-4 text-primary">Brand: TCL</h3>
+    <div class="row g-4">
+      <!-- 8 TCL Products -->
+      <div class="col-md-3"><div class="card product-card"><img src="tclled.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">TCL LED TV</h5><p class="card-text">Smart viewing experience.</p><span class="price">$499</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="tclsoundbar.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">TCL Soundbar</h5><p class="card-text">Clear sound.</p><span class="price">$199</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="washer6.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">TCL Washer</h5><p class="card-text">Efficient wash.</p><span class="price">$579</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="refrigirator5.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">TCL Refrigerator</h5><p class="card-text">Smart cooling.</p><span class="price">$879</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="microwave5.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">TCL Microwave</h5><p class="card-text">Quick heating.</p><span class="price">$229</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="ac5.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">TCL Air Conditioner</h5><p class="card-text">Cooling tech.</p><span class="price">$699</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="oven6.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">TCL Oven</h5><p class="card-text">Smart baking.</p><span class="price">$339</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="purifier5.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">TCL Air Purifier</h5><p class="card-text">Clean air.</p><span class="price">$189</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+    </div>
+  </div>
+<div class="divider-3d"></div>
+  <!-- ===== BRAND: Orient ===== -->
+  <div class="brand-section mb-5">
+    <h3 id="brand-orient" class="mb-4 text-primary">Brand: Orient</h3>
+    <div class="row g-4">
+      <!-- 8 Orient Products -->
+      <div class="col-md-3"><div class="card product-card"><img src="washer7.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Orient Washer</h5><p class="card-text">Smart wash.</p><span class="price">$549</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="refrigirator6.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Orient Refrigerator</h5><p class="card-text">Inverter cooling.</p><span class="price">$859</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="microwave6.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Orient Microwave</h5><p class="card-text">Quick heating.</p><span class="price">$219</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="ac6.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Orient AC</h5><p class="card-text">Efficient cooling.</p><span class="price">$679</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="oven8.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Orient Oven</h5><p class="card-text">Smart baking.</p><span class="price">$329</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="dryer5.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Orient Dryer</h5><p class="card-text">Gentle drying.</p><span class="price">$479</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="blender6.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Orient Blender</h5><p class="card-text">Smooth blending.</p><span class="price">$119</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="purifier6.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Orient Air Purifier</h5><p class="card-text">Clean air.</p><span class="price">$189</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+    </div>
+  </div>
+<div class="divider-3d"></div>
+  <!-- ===== BRAND: Panasonic ===== -->
+  <div class="brand-section mb-5">
+    <h3 id="brand-panasonic" class="mb-4 text-primary">Brand: Panasonic</h3>
+    <div class="row g-4">
+      <!-- 8 Panasonic Products -->
+      <div class="col-md-3"><div class="card product-card"><img src="washer6.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Panasonic Washer</h5><p class="card-text">Smart wash.</p><span class="price">$559</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="refrigirator7.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Panasonic Refrigerator</h5><p class="card-text">Efficient cooling.</p><span class="price">$859</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="microwave7.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Panasonic Microwave</h5><p class="card-text">Quick heating.</p><span class="price">$219</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="ac7.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Panasonic AC</h5><p class="card-text">Efficient cooling.</p><span class="price">$679</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="oven7.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Panasonic Oven</h5><p class="card-text">Smart baking.</p><span class="price">$329</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="dryer6.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Panasonic Dryer</h5><p class="card-text">Gentle drying.</p><span class="price">$479</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="blender8.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Panasonic Blender</h5><p class="card-text">Smooth blending.</p><span class="price">$119</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+      <div class="col-md-3"><div class="card product-card"><img src="purifier7.jpg" alt=""><div class="card-body d-flex flex-column"><h5 class="card-title">Panasonic Air Purifier</h5><p class="card-text">Clean air.</p><span class="price">$189</span><button class="add-to-cart btn btn-primary btn-sm">Add to Cart</button></div></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ====== CART SIDEBAR ====== -->
+<div id="cartSidebar" class="cart-sidebar position-fixed top-0 end-0 bg-white h-100 shadow p-3">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h4 class="m-0">Shopping Cart</h4>
+      <button id="closeCartBtn" class="btn btn-sm btn-danger">&times;</button>
+    </div>
+    <div id="cartItems"></div>
+    <hr>
+    <p class="fw-bold">Subtotal: $<span id="cartSubtotal">0</span></p>
+    <button id="checkoutBtn" class="btn btn-success w-100">Checkout</button>
+  </div>
+
+
+  
+<!-- ====== FOOTER ====== -->
+<footer class="text-center py-4 mt-5">
+  <div class="container">
+    <div class="mb-3">
+      <a href="#" class="me-3"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
+      <a href="#" class="me-3"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+    <p class="mb-2">
+      © 2025 La Imperial Appliances – All Rights Reserved. Crafted with 
+      <i class="fas fa-heart text-danger"></i> for you!
+    </p>
+    <p>
+      <a href="#">Privacy Policy</a> |
+      <a href="#">Terms of Use</a> |
+      <a href="mailto:info@laimperial.com">info@laimperial.com</a>
+    </p>
+  </div>
+</footer>
+
+<!-- JS -->
+ <script src="cart.js"></script>
+ <script src="compare.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+
+
+
+  // ====== PRODUCT FILTERING BY CATEGORY ======
+  const categoryButtons = document.querySelectorAll('.category-btn');
+  const productCards = document.querySelectorAll('.product-card');
+
+  categoryButtons.forEach(btn => {
+    btn.addEventListener('click', function() {
+      // Remove active from all
+      categoryButtons.forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+
+      const category = this.getAttribute('data-category');
+
+      productCards.forEach(card => {
+        const title = card.querySelector('.card-title').innerText.toLowerCase();
+        const catMap = {
+          washer: ['washer', 'washing machine'],
+          refrigerator: ['refrigerator'],
+          microwave: ['microwave'],
+          ac: ['ac', 'air conditioner', 'split'],
+          oven: ['oven'],
+          dryer: ['dryer'],
+          blender: ['blender', 'mixer'],
+          airpurifier: ['air purifier']
+        };
+
+        if(category === 'all') {
+          card.parentElement.style.display = 'block';
+        } else {
+          const match = catMap[category].some(keyword => title.includes(keyword));
+          card.parentElement.style.display = match ? 'block' : 'none';
+        }
+      });
+    });
+  });
+
+// ===== AUTO-OPEN CATEGORY FROM URL =====
+const urlParams = new URLSearchParams(window.location.search);
+const categoryFromURL = urlParams.get('category');
+
+if(categoryFromURL){
+  const btn = document.querySelector(`.category-btn[data-category="${categoryFromURL}"]`);
+  if(btn){
+    btn.click(); // ye filter trigger karega
+    btn.scrollIntoView({behavior: 'smooth', block: 'center'}); // optional: scroll to filter
+  }
+}
+
+
+  // Set "All" active by default
+  const checkoutPage = document.getElementById('checkoutPage');
+const mainContent = document.querySelector('body > :not(#checkoutPage)'); // everything else
+const checkoutButton = document.getElementById('checkoutBtn');
+
+checkoutButton.addEventListener('click', () => {
+  // Hide all other content
+  document.querySelector('body > :not(#checkoutPage)').style.display = 'none';
+  checkoutPage.style.display = 'flex';
+});
+
+// Handle Done / Confirm Order
+document.getElementById('checkoutForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  this.style.display = 'none';
+  document.getElementById('orderConfirmation').style.display = 'block';
+});
+
+// Back to products
+document.getElementById('backToProducts').addEventListener('click', () => {
+  checkoutPage.style.display = 'none';
+  document.querySelector('body > :not(#checkoutPage)').style.display = 'block';
+});
+
+window.onload = function() {
+    const hash = window.location.hash;
+    if (hash) {
+        const element = document.querySelector(hash);
+        if (element) {
+            element.scrollIntoView({ behavior: "smooth" });
+        }
+    }
+};
+
+</script>
+
+
+</body>
+</html>

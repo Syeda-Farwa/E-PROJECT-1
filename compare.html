@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>COMPARE | La Imperial Appliances</title>
+
+  <!-- Bootstrap + Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="compare.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="la.png">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="mainlogo.png" alt="Logo" class="nav-logo">
+    </a>
+    <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div id="navbarNav" class="collapse navbar-collapse justify-content-end">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="brands.html">Brands</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="compare.html">Compare</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="#" id="cartToggle"><i class="bi bi-cart"></i></a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <header class="compare-hero">
+        <!-- ====== HERO IMAGE CAROUSEL ====== -->
+  <div class="neon-triangle triangle1"></div>
+<div class="neon-triangle triangle2"></div>
+<div class="neon-triangle triangle3"></div>
+<div class="neon-triangle triangle4"></div>
+
+  <div class="container text-center hero-inner">
+    <h1>LA IMPERIAL</h1>
+    <p class="lead">Compare our products with ease</p>
+  </div>
+  </header>
+
+<main class="compare-main">
+  <div class="container">
+    <section class="selector-area">
+      <div class="row gx-4">
+        <!-- Slot 1 -->
+        <div class="col-md-4">
+          <div class="selector-card">
+            <label class="slot-label">Slot 1</label>
+            <select id="select-0" class="form-select product-select"></select>
+            <div id="preview-0" class="product-preview"></div>
+            <button class="btn btn-outline-danger btn-sm mt-2 w-100 clear-btn" data-slot="0">
+              <i class="fa-solid fa-xmark"></i> Remove
+            </button>
+          </div>
+        </div>
+        <!-- Slot 2 -->
+        <div class="col-md-4">
+          <div class="selector-card">
+            <label class="slot-label">Slot 2</label>
+            <select id="select-1" class="form-select product-select"></select>
+            <div id="preview-1" class="product-preview"></div>
+            <button class="btn btn-outline-danger btn-sm mt-2 w-100 clear-btn" data-slot="1">
+              <i class="fa-solid fa-xmark"></i> Remove
+            </button>
+          </div>
+        </div>
+        <!-- Slot 3 -->
+        <div class="col-md-4">
+          <div class="selector-card">
+            <label class="slot-label">Slot 3</label>
+            <select id="select-2" class="form-select product-select"></select>
+            <div id="preview-2" class="product-preview"></div>
+            <button class="btn btn-outline-danger btn-sm mt-2 w-100 clear-btn" data-slot="2">
+              <i class="fa-solid fa-xmark"></i> Remove
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-4">
+        <button id="compareNow" class="btn btn-compare btn-lg me-2">
+  <i class="fa-solid fa-scale-balanced"></i> Compare Now
+</button>
+
+        <button id="clearAll" class="btn btn-outline-secondary btn-lg"><i class="fa-solid fa-trash"></i> Clear All</button>
+      </div>
+    </section>
+
+    <section id="compareResult" class="compare-result mt-5" aria-live="polite"></section>
+  </div>
+</main>
+
+<div id="cartSidebar" class="cart-sidebar position-fixed top-0 end-0 bg-white h-100 shadow p-3">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h4 class="m-0">Shopping Cart</h4>
+    <button id="closeCartBtn" class="btn btn-sm btn-danger">&times;</button>
+  </div>
+  <div id="cartItems"></div>
+  <hr>
+  <p class="fw-bold">Subtotal: $<span id="cartSubtotal">0</span></p>
+  <button id="checkoutBtn" class="btn btn-success w-100">Checkout</button>
+</div>
+
+<footer class="text-center py-4 mt-5">
+  <div class="container">
+    <div class="mb-3">
+      <a href="#" class="me-3"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
+      <a href="#" class="me-3"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+    <p class="mb-2">
+      © 2025 La Imperial Appliances – All Rights Reserved. Crafted with 
+      <i class="fas fa-heart text-danger"></i> for you!
+    </p>
+    <p>
+      <a href="#">Privacy Policy</a> |
+      <a href="#">Terms of Use</a> |
+      <a href="mailto:info@laimperial.com">info@laimperial.com</a>
+    </p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="cart.js"></script>
+
+<script>
+const PRODUCTS = [
+  // ===== Samsung =====
+  {id:'samsung-w1', name:'Samsung Smart Washer', brand:'Samsung', category:'washer', price:599, image:'washer1.jpg', specs:{Technology:'EcoBubble™', Capacity:'8 kg', Warranty:'2 Years', Energy:'A+++'}},
+  {id:'samsung-r1', name:'Samsung Refrigerator', brand:'Samsung', category:'refrigerator', price:899, image:'refrigirator1.jpg', specs:{Technology:'No-Frost & Inverter', Capacity:'300 L', Warranty:'2 Years', Energy:'A++'}},
+  {id:'samsung-m1', name:'Samsung Microwave', brand:'Samsung', category:'microwave', price:249, image:'microwave1.jpg', specs:{Technology:'Smart Sensor Heating', Capacity:'25 L', Warranty:'1 Year', Energy:'A+'}},
+  {id:'samsung-ac1', name:'Samsung AC Split', brand:'Samsung', category:'ac', price:699, image:'ac1.jpg', specs:{Technology:'Energy-efficient cooling', Capacity:'1.5 Ton', Warranty:'2 Years', Energy:'A++'}},
+  {id:'samsung-o1', name:'Samsung Oven', brand:'Samsung', category:'oven', price:349, image:'oven1.jpg', specs:{Technology:'Smart baking & grilling', Capacity:'35 L', Warranty:'1 Year', Energy:'A+'}},
+  {id:'samsung-d1', name:'Samsung Dryer', brand:'Samsung', category:'dryer', price:499, image:'dryer1.jpg', specs:{Technology:'Gentle drying', Capacity:'8 kg', Warranty:'2 Years', Energy:'A++'}},
+  {id:'samsung-b1', name:'Samsung Blender', brand:'Samsung', category:'blender', price:129, image:'blender1.jpg', specs:{Technology:'Smooth blending', Capacity:'1.5 L', Warranty:'1 Year', Energy:'A'}},
+  {id:'samsung-p1', name:'Samsung Air Purifier', brand:'Samsung', category:'purifier', price:199, image:'purifier1.jpg', specs:{Technology:'Fresh air purifier', Capacity:'50 m²', Warranty:'1 Year', Energy:'A++'}},
+
+  // ===== LG =====
+  {id:'lg-w1', name:'LG Washer', brand:'LG', category:'washer', price:579, image:'washer2.jpg', specs:{Technology:'TurboWash', Capacity:'8 kg', Warranty:'2 Years', Energy:'A+++'}},
+  {id:'lg-r1', name:'LG Refrigerator', brand:'LG', category:'refrigerator', price:899, image:'refrigirator2.jpg', specs:{Technology:'Smart Inverter Compressor', Capacity:'300 L', Warranty:'2 Years', Energy:'A++'}},
+  {id:'lg-m1', name:'LG Microwave', brand:'LG', category:'microwave', price:239, image:'microwave2.jpg', specs:{Technology:'Smart Heating', Capacity:'25 L', Warranty:'1 Year', Energy:'A+'}},
+  {id:'lg-ac1', name:'LG AC Split', brand:'LG', category:'ac', price:699, image:'ac2.jpg', specs:{Technology:'Dual inverter cooling', Capacity:'1.5 Ton', Warranty:'2 Years', Energy:'A++'}},
+  {id:'lg-o1', name:'LG Oven', brand:'LG', category:'oven', price:349, image:'oven2.jpg', specs:{Technology:'Smart Baking', Capacity:'35 L', Warranty:'1 Year', Energy:'A+'}},
+  {id:'lg-d1', name:'LG Dryer', brand:'LG', category:'dryer', price:499, image:'dryer2.jpg', specs:{Technology:'Gentle drying', Capacity:'8 kg', Warranty:'2 Years', Energy:'A++'}},
+  {id:'lg-b1', name:'LG Blender', brand:'LG', category:'blender', price:129, image:'blender2.jpg', specs:{Technology:'Smooth blending', Capacity:'1.5 L', Warranty:'1 Year', Energy:'A'}},
+  {id:'lg-p1', name:'LG Air Purifier', brand:'LG', category:'purifier', price:199, image:'purifier2.jpg', specs:{Technology:'Clean Air', Capacity:'50 m²', Warranty:'1 Year', Energy:'A++'}},
+
+  // ===== Haier =====
+  {id:'haier-w1', name:'Haier Washer', brand:'Haier', category:'washer', price:559, image:'washer3.jpg', specs:{Technology:'Smart Cleaning Tech', Capacity:'8 kg', Warranty:'2 Years', Energy:'A+++'}},
+  {id:'haier-r1', name:'Haier Refrigerator', brand:'Haier', category:'refrigerator', price:879, image:'refrigirator3.jpg', specs:{Technology:'Inverter Cooling', Capacity:'300 L', Warranty:'2 Years', Energy:'A++'}},
+  {id:'haier-m1', name:'Haier Microwave', brand:'Haier', category:'microwave', price:229, image:'microwave3.png', specs:{Technology:'Quick Heating', Capacity:'25 L', Warranty:'1 Year', Energy:'A+'}},
+  {id:'haier-ac1', name:'Haier AC Split', brand:'Haier', category:'ac', price:679, image:'ac3.jpg', specs:{Technology:'Efficient Cooling', Capacity:'1.5 Ton', Warranty:'2 Years', Energy:'A++'}},
+  {id:'haier-o1', name:'Haier Oven', brand:'Haier', category:'oven', price:339, image:'oven3.jpg', specs:{Technology:'Smart Oven', Capacity:'35 L', Warranty:'1 Year', Energy:'A+'}},
+  {id:'haier-d1', name:'Haier Dryer', brand:'Haier', category:'dryer', price:489, image:'dryer3.jpg', specs:{Technology:'Gentle Drying', Capacity:'8 kg', Warranty:'2 Years', Energy:'A++'}},
+  {id:'haier-b1', name:'Haier Blender', brand:'Haier', category:'blender', price:119, image:'blender3.jpg', specs:{Technology:'Smooth Blending', Capacity:'1.5 L', Warranty:'1 Year', Energy:'A'}},
+  {id:'haier-p1', name:'Haier Air Purifier', brand:'Haier', category:'purifier', price:189, image:'purifier3.jpg', specs:{Technology:'Fresh Air Purifier', Capacity:'50 m²', Warranty:'1 Year', Energy:'A++'}},
+
+  // ===== Dawlance =====
+  {id:'dawlance-w1', name:'Dawlance Washer', brand:'Dawlance', category:'washer', price:569, image:'washer4.jpg', specs:{Technology:'Smart Washing', Capacity:'8 kg', Warranty:'2 Years', Energy:'A+++'}},
+  {id:'dawlance-r1', name:'Dawlance Refrigerator', brand:'Dawlance', category:'refrigerator', price:859, image:'refrigirator4.jpg', specs:{Technology:'Efficient Cooling', Capacity:'300 L', Warranty:'2 Years', Energy:'A++'}},
+  {id:'dawlance-m1', name:'Dawlance Microwave', brand:'Dawlance', category:'microwave', price:219, image:'microwave4.jpg', specs:{Technology:'Quick Heating', Capacity:'25 L', Warranty:'1 Year', Energy:'A+'}},
+  {id:'dawlance-ac1', name:'Dawlance AC Split', brand:'Dawlance', category:'ac', price:669, image:'ac4.jpg', specs:{Technology:'Cooling System', Capacity:'1.5 Ton', Warranty:'2 Years', Energy:'A++'}},
+  {id:'dawlance-o1', name:'Dawlance Oven', brand:'Dawlance', category:'oven', price:329, image:'oven4.jpg', specs:{Technology:'Smart Oven', Capacity:'35 L', Warranty:'1 Year', Energy:'A+'}},
+  {id:'dawlance-d1', name:'Dawlance Dryer', brand:'Dawlance', category:'dryer', price:479, image:'dryer4.jpg', specs:{Technology:'Gentle Drying', Capacity:'8 kg', Warranty:'2 Years', Energy:'A++'}},
+  {id:'dawlance-b1', name:'Dawlance Blender', brand:'Dawlance', category:'blender', price:119, image:'blender4.jpg', specs:{Technology:'Smooth Blending', Capacity:'1.5 L', Warranty:'1 Year', Energy:'A'}},
+  {id:'dawlance-p1', name:'Dawlance Air Purifier', brand:'Dawlance', category:'purifier', price:189, image:'purifier4.jpg', specs:{Technology:'Fresh Air Purifier', Capacity:'50 m²', Warranty:'1 Year', Energy:'A++'}},
+
+  // ===== Kenwood =====
+  {id:'kenwood-m1', name:'Kenwood Mixer', brand:'Kenwood', category:'mixer', price:159, image:'washer5.jpg', specs:{Technology:'Professional Mixing', Capacity:'1.5 L', Warranty:'2 Years', Energy:'A+'}},
+  {id:'kenwood-b1', name:'Kenwood Blender', brand:'Kenwood', category:'blender', price:129, image:'blender5.jpg', specs:{Technology:'Smooth Blending', Capacity:'1.5 L', Warranty:'1 Year', Energy:'A'}},
+  {id:'kenwood-t1', name:'Kenwood Toaster', brand:'Kenwood', category:'toaster', price:69, image:'kenwoodtoaster.jpg', specs:{Technology:'Crispy Toasts', Capacity:'2 slices', Warranty:'1 Year', Energy:'A'}},
+  {id:'kenwood-c1', name:'Kenwood Coffee Maker', brand:'Kenwood', category:'coffeemaker', price:89, image:'kenwoodcoffeemaker.jpg', specs:{Technology:'Fresh Coffee', Capacity:'1 L', Warranty:'1 Year', Energy:'A+'}},
+  {id:'kenwood-f1', name:'Kenwood Food Processor', brand:'Kenwood', category:'foodprocessor', price:199, image:'kenwoodfoodprocessor.jpg', specs:{Technology:'Smart Processing', Capacity:'2 L', Warranty:'2 Years', Energy:'A++'}},
+  {id:'kenwood-j1', name:'Kenwood Juicer', brand:'Kenwood', category:'juicer', price:149, image:'kenwoodjuicer.jpg', specs:{Technology:'Fresh Juice', Capacity:'1.5 L', Warranty:'1 Year', Energy:'A'}},
+  {id:'kenwood-o1', name:'Kenwood Oven', brand:'Kenwood', category:'oven', price:299, image:'oven5.jpg', specs:{Technology:'Smart Baking', Capacity:'35 L', Warranty:'1 Year', Energy:'A+'}},
+  {id:'kenwood-af1', name:'Kenwood Air Fryer', brand:'Kenwood', category:'airfryer', price:179, image:'kenwoodairfryer.jpg', specs:{Technology:'Healthy Frying', Capacity:'3 L', Warranty:'1 Year', Energy:'A++'}},
+
+  // ===== TCL =====
+  {id:'tcl-tv1', name:'TCL LED TV', brand:'TCL', category:'tv', price:499, image:'tclled.jpg', specs:{Technology:'Smart Viewing Experience', Capacity:'55 inch', Warranty:'2 Years', Energy:'A++'}},
+  {id:'tcl-sb1', name:'TCL Soundbar', brand:'TCL', category:'soundbar', price:199, image:'tclsoundbar.jpg', specs:{Technology:'Clear Sound', Capacity:'N/A', Warranty:'1 Year', Energy:'A+'}},
+  {id:'tcl-w1', name:'TCL Washer', brand:'TCL', category:'washer', price:579, image:'washer6.jpg', specs:{Technology:'Efficient Wash', Capacity:'8 kg', Warranty:'2 Years', Energy:'A+++'}},
+  {id:'tcl-r1', name:'TCL Refrigerator', brand:'TCL', category:'refrigerator', price:879, image:'refrigirator5.jpg', specs:{Technology:'Smart Cooling', Capacity:'300 L', Warranty:'2 Years', Energy:'A++'}},
+  {id:'tcl-m1', name:'TCL Microwave', brand:'TCL', category:'microwave', price:229, image:'microwave5.jpg', specs:{Technology:'Quick Heating', Capacity:'25 L', Warranty:'1 Year', Energy:'A+'}},
+  {id:'tcl-ac1', name:'TCL Air Conditioner', brand:'TCL', category:'ac', price:699, image:'ac5.jpg', specs:{Technology:'Cooling Tech', Capacity:'1.5 Ton', Warranty:'2 Years', Energy:'A++'}},
+  {id:'tcl-o1', name:'TCL Oven', brand:'TCL', category:'oven', price:339, image:'oven6.jpg', specs:{Technology:'Smart Baking', Capacity:'35 L', Warranty:'1 Year', Energy:'A+'}},
+  {id:'tcl-p1', name:'TCL Air Purifier', brand:'TCL', category:'purifier', price:189, image:'purifier5.jpg', specs:{Technology:'Clean Air', Capacity:'50 m²', Warranty:'1 Year', Energy:'A++'}},
+
+  // ===== Orient =====
+  {id:'orient-w1', name:'Orient Washer', brand:'Orient', category:'washer', price:549, image:'washer7.jpg', specs:{Technology:'Smart Wash', Capacity:'8 kg', Warranty:'2 Years', Energy:'A+++'}},
+  {id:'orient-r1', name:'Orient Refrigerator', brand:'Orient', category:'refrigerator', price:859, image:'refrigirator6.jpg', specs:{Technology:'Inverter Cooling', Capacity:'300 L', Warranty:'2 Years', Energy:'A++'}},
+  {id:'orient-m1', name:'Orient Microwave', brand:'Orient', category:'microwave', price:219, image:'microwave6.jpg', specs:{Technology:'Quick Heating', Capacity:'25 L', Warranty:'1 Year', Energy:'A+'}},
+  {id:'orient-ac1', name:'Orient AC', brand:'Orient', category:'ac', price:679, image:'ac6.jpg', specs:{Technology:'Efficient Cooling', Capacity:'1.5 Ton', Warranty:'2 Years', Energy:'A++'}},
+  {id:'orient-o1', name:'Orient Oven', brand:'Orient', category:'oven', price:329, image:'oven8.jpg', specs:{Technology:'Smart Baking', Capacity:'35 L', Warranty:'1 Year', Energy:'A+'}},
+  {id:'orient-d1', name:'Orient Dryer', brand:'Orient', category:'dryer', price:479, image:'dryer5.jpg', specs:{Technology:'Gentle Drying', Capacity:'8 kg', Warranty:'2 Years', Energy:'A++'}},
+  {id:'orient-b1', name:'Orient Blender', brand:'Orient', category:'blender', price:119, image:'blender6.jpg', specs:{Technology:'Smooth Blending', Capacity:'1.5 L', Warranty:'1 Year', Energy:'A'}},
+  {id:'orient-p1', name:'Orient Air Purifier', brand:'Orient', category:'purifier', price:189, image:'purifier6.jpg', specs:{Technology:'Clean Air', Capacity:'50 m²', Warranty:'1 Year', Energy:'A++'}},
+
+  // ===== Panasonic =====
+  {id:'panasonic-w1', name:'Panasonic Washer', brand:'Panasonic', category:'washer', price:559, image:'washer6.jpg', specs:{Technology:'Smart Wash', Capacity:'8 kg', Warranty:'2 Years', Energy:'A+++'}},
+  {id:'panasonic-r1', name:'Panasonic Refrigerator', brand:'Panasonic', category:'refrigerator', price:859, image:'refrigirator7.jpg', specs:{Technology:'Efficient Cooling', Capacity:'300 L', Warranty:'2 Years', Energy:'A++'}},
+  {id:'panasonic-m1', name:'Panasonic Microwave', brand:'Panasonic', category:'microwave', price:219, image:'microwave7.jpg', specs:{Technology:'Quick Heating', Capacity:'25 L', Warranty:'1 Year', Energy:'A+'}},
+  {id:'panasonic-ac1', name:'Panasonic AC', brand:'Panasonic', category:'ac', price:679, image:'ac7.jpg', specs:{Technology:'Efficient Cooling', Capacity:'1.5 Ton', Warranty:'2 Years', Energy:'A++'}},
+  {id:'panasonic-o1', name:'Panasonic Oven', brand:'Panasonic', category:'oven', price:329, image:'oven7.jpg', specs:{Technology:'Smart Baking', Capacity:'35 L', Warranty:'1 Year', Energy:'A+'}},
+  {id:'panasonic-d1', name:'Panasonic Dryer', brand:'Panasonic', category:'dryer', price:479, image:'dryer6.jpg', specs:{Technology:'Gentle Drying', Capacity:'8 kg', Warranty:'2 Years', Energy:'A++'}},
+  {id:'panasonic-b1', name:'Panasonic Blender', brand:'Panasonic', category:'blender', price:119, image:'blender8.jpg', specs:{Technology:'Smooth Blending', Capacity:'1.5 L', Warranty:'1 Year', Energy:'A'}},
+  {id:'panasonic-p1', name:'Panasonic Air Purifier', brand:'Panasonic', category:'purifier', price:189, image:'purifier7.jpg', specs:{Technology:'Clean Air', Capacity:'50 m²', Warranty:'1 Year', Energy:'A++'}}
+];
+
+
+/* ========= State ========= */
+const MAX_SLOTS = 3;
+const slots = [null, null, null]; // will hold product IDs
+
+/* Helpers */
+function q(sel){ return document.querySelector(sel); }
+function qa(sel){ return Array.from(document.querySelectorAll(sel)); }
+function capitalize(s){ return s.charAt(0).toUpperCase()+s.slice(1); }
+
+/* Populate selectors */
+function populateSelectors(){
+  for(let i=0;i<MAX_SLOTS;i++){
+    const select = q('#select-'+i);
+    select.innerHTML = '<option value="">— Select a product —</option>';
+
+    const categories = {};
+    PRODUCTS.forEach(p=>{
+      categories[p.category] = categories[p.category] || {};
+      categories[p.category][p.brand] = categories[p.category][p.brand] || [];
+      categories[p.category][p.brand].push(p);
+    });
+
+    Object.keys(categories).sort().forEach(cat=>{
+      const catOptgroup = document.createElement('optgroup');
+      catOptgroup.label = capitalize(cat);
+      const brands = categories[cat];
+      Object.keys(brands).sort().forEach(brand=>{
+        brands[brand].forEach(prod=>{
+          const opt = document.createElement('option');
+          opt.value = prod.id;
+          opt.text = `${prod.brand} — ${prod.name} — $${prod.price}`;
+          catOptgroup.appendChild(opt);
+        });
+      });
+      select.appendChild(catOptgroup);
+    });
+
+    // Update slot on change
+    select.addEventListener('change', e=>{
+      const id = e.target.value || null;
+      slots[i] = id
+    });
+  }
+}
+
+/* Render preview */
+function renderPreview(slot){
+  const wrap = q('#preview-'+slot);
+  wrap.innerHTML = '';
+  const id = slots[slot];
+  if(!id){
+    wrap.innerHTML = '<div class="empty-preview"><i class="fa-solid fa-box-open fa-2x"></i><p class="muted">No product selected</p></div>';
+    return;
+  }
+
+  const prod = PRODUCTS.find(p=>p.id===id);
+  const specs = prod.specs || {};
+  wrap.innerHTML = `
+    <div class="preview-card">
+      <div class="img-wrap"><img src="${prod.image}" alt="${prod.name}"></div>
+      <div class="info">
+        <h5>${prod.name}</h5>
+        <p class="muted">${prod.brand} • ${capitalize(prod.category)}</p>
+        <p class="price">$${prod.price}</p>
+        <ul class="mini-specs">
+          ${Object.entries(specs).slice(0,3).map(([k,v])=>`<li><strong>${k}:</strong> ${v}</li>`).join('')}
+        </ul>
+        <div class="preview-actions">
+          <button class="btn btn-sm btn-primary view-btn" data-id="${prod.id}"><i class="fa-solid fa-eye"></i> View</button>
+          <button class="btn btn-sm btn-success add-to-cart" data-id="${prod.id}"><i class="fa-solid fa-cart-plus"></i> Add</button>
+        </div>
+      </div>
+    </div>`;
+}
+
+/* Clear slots */
+function clearSlot(idx){ 
+  slots[idx]=null; 
+  q('#select-'+idx).value=''; 
+  renderPreview(idx); 
+}
+function clearAll(){ 
+  for(let i=0;i<MAX_SLOTS;i++) clearSlot(i); 
+  q('#compareResult').innerHTML=''; 
+}
+
+/* Bind buttons */
+function bindButtons(){
+  qa('.clear-btn').forEach(btn=> btn.addEventListener('click', e=> clearSlot(e.currentTarget.dataset.slot)));
+  q('#clearAll').addEventListener('click', clearAll);
+  q('#compareNow').addEventListener('click', compareNow);
+}
+
+/* Compare Now - Fully fixed */
+function compareNow(){
+  const chosen = slots.map(id=>PRODUCTS.find(p=>p.id===id)||null);
+
+  if(chosen.every(c=>!c)){
+    q('#compareResult').innerHTML='<div class="empty-compare">Select at least one product to compare.</div>'; 
+    return; 
+  }
+
+  // Collect all specs keys
+  const specKeys = new Set();
+  chosen.forEach(p=> p && p.specs && Object.keys(p.specs).forEach(k=>specKeys.add(k)));
+  const specList = Array.from(specKeys);
+
+  let html = `<div class="compare-cards">`;
+
+  // Header row: Product image + name + price
+  html += `<div class="compare-row">`;
+  html += `<div class="compare-feature-title">Product</div>`;
+  chosen.forEach(p=>{
+    if(p){
+      html += `<div class="compare-cell">
+                <img src="${p.image}" alt="${p.name}" style="max-width:100px">
+                <p>${p.name}</p>
+                <p>$${p.price}</p>
+               </div>`;
+    } else html += `<div class="compare-cell empty">—</div>`;
+  });
+  html += `</div>`;
+
+  // Specs rows
+  specList.forEach(spec=>{
+    html += `<div class="compare-row"><div class="compare-feature-title">${spec}</div>`;
+    chosen.forEach(p=>{
+      let val = p && p.specs && p.specs[spec] ? p.specs[spec] : '—';
+      html += `<div class="compare-cell">${val}</div>`;
+    });
+    html += `</div>`;
+  });
+
+  html += `</div>`; // End compare-cards
+
+  q('#compareResult').innerHTML = html;
+}
+
+/* Init */
+(function init(){
+  populateSelectors();
+  bindButtons();
+  for(let i=0;i<MAX_SLOTS;i++) renderPreview(i);
+})();
+
+function renderPreview(slot){
+  const wrap = q('#preview-'+slot);
+  wrap.innerHTML = '';
+  const id = slots[slot];
+  if(!id){
+    wrap.innerHTML = '<div class="empty-preview"><i class="fa-solid fa-box-open fa-2x"></i><p class="muted">No product selected</p></div>';
+    return;
+  }
+
+  const prod = PRODUCTS.find(p=>p.id===id);
+  const specs = prod.specs || {};
+  wrap.innerHTML = `
+    <div class="preview-card">
+      <div class="img-wrap"><img src="${prod.image}" alt="${prod.name}"></div>
+      <div class="info">
+        <h5>${prod.name}</h5>
+        <p class="muted">${prod.brand} • ${capitalize(prod.category)}</p>
+        <p class="price">$${prod.price}</p>
+        <ul class="mini-specs">
+          ${Object.entries(specs).slice(0,3).map(([k,v])=>`<li><strong>${k}:</strong> ${v}</li>`).join('')}
+        </ul>
+        <div class="preview-actions">
+          <button class="btn btn-sm btn-primary view-btn" data-id="${prod.id}"><i class="fa-solid fa-eye"></i> View</button>
+          <button class="btn btn-sm btn-success add-to-cart" data-id="${prod.id}"><i class="fa-solid fa-cart-plus"></i> Add</button>
+          <button class="btn btn-sm btn-warning buy-now" data-id="${prod.id}"><i class="fa-solid fa-bolt"></i> Buy Now</button>
+        </div>
+      </div>
+    </div>`;
+
+  // Bind Buy Now button
+  const buyBtn = wrap.querySelector('.buy-now');
+  buyBtn.addEventListener('click', ()=>{
+    // You can replace this with a redirect to checkout page with the product ID
+    alert(`Proceed to buy: ${prod.name} for $${prod.price}`);
+    // Example: window.location.href = `checkout.html?product=${prod.id}`;
+  });
+}
+
+
+
+</script>
+
+</body>
+</html>
